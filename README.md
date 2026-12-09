@@ -13,7 +13,7 @@ git pull
 
 ## What's here
 
-- [`01 Handouts/`](01%20Handouts): the syllabi, calendars, lab guidelines and other course handouts (see below).
+- [`01 Handouts/`](01%20Handouts): the syllabi, lab guidelines and other course handouts (see below).
 - [`02 Assignments/`](02%20Assignments): one folder per lab. Each has its assignment documents and, where a lab has starter code, a `starter/` folder.
 - [`03 Milestones/`](03%20Milestones): the project milestone, report, test plan and presentation descriptions for both courses.
 
@@ -22,7 +22,6 @@ git pull
 Start here for how each course runs:
 
 - **Syllabi:** [CEN4907C (Design 1)](01%20Handouts/CEN4907C-Syllabus.pdf) and [CEN4908C (Design 2)](01%20Handouts/CEN4908C-Syllabus.pdf)
-- **Calendars:** [CEN4907C (Design 1)](01%20Handouts/CEN4907C-Calendar.pdf) and [CEN4908C (Design 2)](01%20Handouts/CEN4908C-Calendar.pdf)
 - **Lab guidelines:** [CpE Lab Guidelines](01%20Handouts/CpE%20Lab%20Guidelines.pdf)
 
 ## Large downloads
