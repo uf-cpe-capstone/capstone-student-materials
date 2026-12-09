@@ -1,0 +1,23 @@
+1 weekday late  10% penalty
+2 weekdays late 25% penalty  
+3 weekdays late 50% penalty.  
+
+Window Setup:
+Ubuntu, Downloads, VM folder
+Initial setup Instructions:
+1. sudo apt install git curl python3
+2. git clone https://github.com/emscripten-core/emsdk.git
+3. emsdk/emsdk install latest
+
+Steps to Test:
+For first assignment graded
+	a. emsdk/emsdk activate latest
+	b. source emsdk/emsdk_env.sh
+1. download wasm.tar.gz and move to Ubuntu
+2. move to vm folder
+3. run bash vm.sh in ubuntu on vm directory
+4. cd wasm 
+5. make
+6. python3 -m http.server
+7. make sure to disable cache in chrome
+8. delete wasm from vm (remember to refresh file explorer after delete because file explorer doesn't automatically display removed folders)
